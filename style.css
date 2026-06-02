@@ -1,0 +1,152 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#fff;
+}
+
+
+.nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 80px;
+    border-bottom:1px solid #ddd;
+}
+
+.logo{
+    color:#ff385c;
+    font-size:28px;
+    font-weight:bold;
+    display:flex;
+    gap:10px;
+}
+
+.search-bar{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    padding:12px 18px;
+    border:1px solid #ddd;
+    border-radius:40px;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+
+.button{
+    border:none;
+    background:#ff385c;
+    color:white;
+    width:35px;
+    height:35px;
+    border-radius:50%;
+    cursor:pointer;
+}
+
+.user-menu{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.menu-icon{
+    display:flex;
+    gap:10px;
+    border:1px solid #ddd;
+    padding:10px 15px;
+    border-radius:30px;
+}
+
+
+.categories{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    padding:25px;
+    border-bottom:1px solid #eee;
+}
+
+.category{
+    text-align:center;
+    color:#666;
+    cursor:pointer;
+}
+
+.category i{
+    font-size:22px;
+    margin-bottom:8px;
+}
+
+.category:hover{
+    color:black;
+}
+
+
+.listings{
+    display:grid;
+    grid-template-columns:repeat(6,1fr);
+    gap:20px;
+    padding:40px 80px;
+}
+
+.card img{
+    border-radius:15px;
+    height:150px;
+    object-fit:cover;
+}
+
+.card h3{
+    margin-top:10px;
+    font-size:16px;
+}
+
+.card p{
+    color:#777;
+    margin-top:5px;
+}
+
+.card h4{
+    margin-top:8px;
+}
+
+
+footer{
+    margin-top:40px;
+    background:#f7f7f7;
+    display:flex;
+    justify-content:space-around;
+    padding:40px;
+}
+
+.footer-column{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.footer-column a{
+    text-decoration:none;
+    color:#555;
+}
+
+
+
+
+    .categories{
+        overflow-x:auto;
+        justify-content:flex-start;
+    }
+
+    .listings{
+        grid-template-columns:1fr;
+        padding:20px;
+    }
+
+    footer{
+        flex-direction:column;
+        gap:30px;
+    }
+}
